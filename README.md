@@ -1,4 +1,4 @@
-# R. Piacent
+# R. Piacentini
 
 Creative technologist, systems thinker, and founder of Piacent Studio.
 
